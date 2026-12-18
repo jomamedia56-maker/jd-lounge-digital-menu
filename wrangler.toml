@@ -1,0 +1,14 @@
+name = "jd-lounge-digital-menu"
+main = "worker/index.js"
+compatibility_date = "2026-12-18"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "jd-lounge-menu"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
