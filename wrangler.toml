@@ -10,5 +10,5 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "jd-lounge-menu"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "e0b4f90f-6f9a-4ed4-8d21-f179429acd64"
 migrations_dir = "migrations"
